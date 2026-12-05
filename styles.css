@@ -597,23 +597,6 @@ button {
     text-wrap: pretty;
 }
 
-.project-role {
-    font-size: 13.5px;
-    line-height: 1.5;
-    color: var(--text-secondary);
-    padding: 8px 12px;
-    background-color: var(--bg-subtle);
-    border-left: 2px solid var(--accent);
-    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-}
-
-.project-role > span:first-child {
-    font-family: var(--font-mono);
-    font-size: 12px;
-    font-weight: 600;
-    color: var(--accent);
-}
-
 .tag-list {
     display: flex;
     flex-wrap: wrap;
