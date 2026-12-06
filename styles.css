@@ -562,6 +562,21 @@ button {
     transition: transform 420ms var(--ease-out);
 }
 
+.project-media--icon {
+    background-color: #f5f7fb;
+    padding: 12px;
+}
+
+.project-media--banner {
+    background: radial-gradient(circle at 12% 15%, #1c0f12 0%, #0d1017 45%, #080b11 100%);
+    padding: 8px;
+}
+
+.project-media--icon img,
+.project-media--banner img {
+    object-fit: contain;
+}
+
 [data-theme="dark"] .project-media img {
     filter: brightness(0.94);
 }
